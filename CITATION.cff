@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "token-story"
-abstract: "Bind a coin launch to a compact origin story and permanent provenance payload."
+abstract: "Static browser tool that turns key: value lines about a coin (name, symbol, supply, decimals) into a SHA-256 hashed JSON record with a fixed Token-2022 step list and a byte meter against Solana's 4,096-byte v1 limit. It stores no story and launches no token."
 repository-code: "https://github.com/nirholas/token-story"
-url: "https://three.ws"
+url: "https://nirholas.github.io/token-story/"
 authors:
   - name: three.ws
     website: "https://three.ws"

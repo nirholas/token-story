@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Bind a coin launch to a compact origin story and permanent provenance payload.
+Turn `key: value` lines about a coin into a hashed JSON record with a fixed Token-2022 step-name list, and show how it sizes against the 4,096-byte Solana transaction v1 limit. It does not store a story, create a mint or send anything.
 
 ## User flow
 
